@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四柱推命の10タイプ診断｜占トーク</title>
+<meta name="description" content="生年月日を入れるだけで、四柱推命の10タイプのどれかが分かります。性格・恋愛・仕事・社会での顔・十二運・天中殺・相性と、今年・今月の運勢つき。">
+<meta property="og:title" content="四柱推命の10タイプ診断｜占トーク">
+<meta property="og:description" content="生年月日を入れるだけで、あなたのタイプと今月の運勢が分かります。">
+<meta name="theme-color" content="#6b5bb5">
+<link rel="stylesheet" href="shindan.css">
+</head>
+<body>
+<main>
+  <header class="top">
+    <p class="brand">占トーク</p>
+    <h1>四柱推命の<br>10タイプ診断</h1>
+    <p class="lead">生年月日を入れると、あなたのタイプと、社会での顔・エネルギーの出かた・天中殺・今年と今月の運勢が分かります。</p>
+  </header>
+
+  <section id="form-area" class="card">
+    <form id="form">
+      <p class="label opt">生年月日 <span class="req">必須</span></p>
+      <div class="selects">
+        <label><select id="by" aria-label="生まれた年"></select>年</label>
+        <label><select id="bm" aria-label="生まれた月"></select>月</label>
+        <label><select id="bd" aria-label="生まれた日"></select>日</label>
+      </div>
+      <p class="label opt">生まれた時刻 <span>任意</span></p>
+      <div class="selects">
+        <label><select id="bh" aria-label="生まれた時"></select>時</label>
+        <label><select id="bmi" aria-label="生まれた分"></select>分</label>
+        <label class="chk"><input type="checkbox" id="bh-unknown">時刻不明</label>
+      </div>
+      <p class="label opt">生まれた都道府県 <span>任意</span><small>時刻が分かるときに使います</small></p>
+      <div class="selects">
+        <select id="bp" aria-label="生まれた都道府県"></select>
+        <label class="chk"><input type="checkbox" id="bp-unknown">不明・海外</label>
+      </div>
+      <p class="label opt">性別 <span>任意</span></p>
+      <div class="selects radios">
+        <label class="chk"><input type="radio" name="bs" value="f">女性</label>
+        <label class="chk"><input type="radio" name="bs" value="m">男性</label>
+        <label class="chk"><input type="radio" name="bs" value="" checked>不明</label>
+      </div>
+      <p class="note">時刻を入れると「心の奥の星」、性別を入れると「いまの10年（大運）」も出ます。時刻はだいたいでも大丈夫です（結果に、同じ結果になる時刻の幅を出します）。都道府県は、生まれた土地の太陽の時刻に直すのに使います。分からない項目は「不明」にしてください。</p>
+      <p id="err" class="err" hidden></p>
+      <button type="submit" class="go">診断する</button>
+      <p class="note">入力した内容は、この画面の中だけで計算します。どこにも送信・保存しません。</p>
+    </form>
+  </section>
+
+  <section id="result" hidden></section>
+
+  <section id="list-area" class="card">
+    <h2>10タイプの一覧</h2>
+    <p class="small">友だちやパートナーのタイプも、生年月日を入れると分かります。タイプを押すと中身を見られます。</p>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section class="card about">
+    <h2>四柱推命ではどこを見る？</h2>
+    <p>四柱推命では、生まれた年・月・日・時の4つに干支（えと）があり、生まれ日の干（日干・にっかん）が、その人自身を表すとされます。</p>
+    <h2>10タイプは、五行と陰陽で分かれる</h2>
+    <p>甲・乙は木、丙・丁は火、戊・己は土、庚・辛は金、壬・癸は水。『書経（しょきょう）』では、木は伸び、火は燃え上がり、土は実らせ、金は形を変え、水はうるおすとされます。それぞれに陽と陰があり、たとえば甲は木の陽、乙は木の陰です。</p>
+    <p class="small">タイプは生まれた日の干で、社会での顔は生まれた月の干、心の奥の星は生まれた時刻の干との関係で見ています。月は季節の区切り（節入り）で変わるので、節入りの日に生まれて時刻が分からないときは、月の星が前後することがあります。0時前後に生まれた人は、生まれた土地の時刻の補正で、前後の日のタイプになることがあります。</p>
+  </section>
+
+  <footer class="foot">
+    <p>占トーク　<a href="https://www.instagram.com/uranai_talk/" rel="noopener">Instagram</a>　<a href="https://x.com/uranai_talk" rel="noopener">X</a></p>
+  </footer>
+</main>
+<script src="config.js"></script>
+<script src="setsu_data.js"></script>
+<script src="text_data.js"></script>
+<script src="calc.js"></script>
+<script src="shindan.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: #2d2a3e; background: #f4f1fb;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  line-height: 1.75; font-size: 16px;
+}
+main { max-width: 560px; margin: 0 auto; padding: 16px 14px 40px; }
+.top { text-align: center; padding: 18px 0 8px; }
+.brand { margin: 0; color: #6b5bb5; font-weight: 700; letter-spacing: .1em; }
+h1 { margin: 4px 0 8px; font-size: 28px; line-height: 1.35; }
+.lead { margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 0 0 8px; }
+h3 { font-size: 16px; margin: 0 0 4px; color: var(--c, #6b5bb5); }
+.card { background: #fff; border-radius: 18px; padding: 18px 16px; margin: 14px 0; box-shadow: 0 2px 10px rgba(80, 60, 160, .08); }
+.label { margin: 0 0 6px; font-weight: 700; }
+.selects { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.selects label { display: flex; align-items: center; gap: 4px; }
+select { font-size: 17px; padding: 8px 6px; border: 1px solid #cfc8ea; border-radius: 10px; background: #fbfaff; color: inherit; }
+.go, .btn {
+  display: block; width: 100%; margin: 14px 0 6px; padding: 14px; font-size: 18px; font-weight: 700;
+  color: #fff; background: #6b5bb5; border: 0; border-radius: 999px; cursor: pointer;
+}
+.btn.sub { background: #fff; color: #6b5bb5; border: 2px solid #6b5bb5; font-size: 16px; padding: 11px; }
+.note, .small { font-size: 13px; color: #6d6880; margin: 6px 0 0; }
+.err { color: #c0392b; font-weight: 700; margin: 8px 0 0; }
+
+.hero { text-align: center; border-top: 8px solid var(--c); }
+.hero img { width: 180px; height: 180px; }
+.hero .you { margin: 0; color: #6d6880; }
+.hero .name { margin: 2px 0; font-size: 26px; font-weight: 800; color: var(--c); }
+.hero .catch { margin: 0; font-weight: 700; }
+.tag { display: inline-block; margin-top: 8px; padding: 2px 12px; border-radius: 999px; font-size: 13px; color: #8a6414; background: #fff4d4; }
+.sec { border-left: 6px solid var(--c); }
+.sec p { margin: 0; }
+.sec .why { font-size: 13px; color: #6d6880; margin-top: 6px; }
+.fortune .star { font-size: 18px; font-weight: 800; color: var(--c); margin: 0 0 4px; }
+.fortune .next { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #f4f1fb; font-size: 14px; }
+
+.list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
+.list button { border: 0; background: #f7f5ff; border-radius: 12px; padding: 6px 2px; cursor: pointer; font: inherit; font-size: 12px; color: inherit; }
+.list img { width: 100%; max-width: 72px; display: block; margin: 0 auto; }
+.list button.me { outline: 3px solid #f2b705; }
+.about p { margin: 0 0 12px; }
+.foot { text-align: center; font-size: 14px; color: #6d6880; }
+.foot a { color: #6b5bb5; }
+.share-img { width: 100%; border-radius: 12px; margin-top: 10px; }
+.label.opt { margin-top: 14px; }
+.label.opt:first-child { margin-top: 0; }
+.label.opt span.req { color: #fff; background: #c0587a; }
+.label.opt span { font-size: 12px; font-weight: 500; color: #6d6880; background: #f4f1fb; border-radius: 999px; padding: 1px 8px; margin-left: 4px; }
+.signs { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; font-size: 15px; }
+.signs dt { color: #6d6880; }
+.signs dd { margin: 0; font-weight: 700; }
+.sec .sub-h { font-weight: 800; color: var(--c); margin: 0 0 4px; }
+.sec .more { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #f4f1fb; font-size: 14px; }
+.teaser { border-left: 6px dashed #cfc8ea; }
+.teaser p { margin: 0; font-size: 14px; color: #6d6880; }
+.teaser button { margin: 10px 0 0; }
+.notice { font-size: 13px; color: #8a6414; background: #fff4d4; border-radius: 12px; padding: 8px 12px; margin: 8px 0 0; text-align: left; }
+.part { margin: 26px 0 4px; font-size: 15px; color: #6d6880; text-align: center; letter-spacing: .1em; }
+.chk { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; padding: 6px 10px; border-radius: 999px; background: #f7f5ff; cursor: pointer; }
+.chk input { width: 18px; height: 18px; margin: 0; accent-color: #6b5bb5; }
+select:disabled { opacity: .4; }
+.chk:has(input:disabled) { opacity: .4; }
+.praise { border-top: 4px solid var(--c); text-align: center; }
+.praise-line { font-size: 18px; font-weight: 800; color: var(--c); margin: 4px 0 10px; line-height: 1.6; }
+.strengths { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; text-align: left; }
+.strengths li { background: #f7f5ff; border-radius: 12px; padding: 8px 12px; font-size: 14px; }
+.strengths b { display: block; font-size: 16px; color: #2d2a3e; }
+.label.opt small { display: block; font-size: 12px; font-weight: 500; color: #6d6880; }
+.scenes-h { margin: 16px 0 6px; font-weight: 800; color: var(--c); text-align: left; }
+.scenes { margin: 0; padding-left: 1.2em; text-align: left; font-size: 15px; }
+.scenes li { margin: 4px 0; }
+.gift { margin: 0; text-align: left; font-size: 15px; }
+.hero .role { margin: 10px auto 8px; display: table; padding: 6px 16px; border-radius: 999px; background: var(--c); color: #fff; font-weight: 800; }
+.hero .role span { display: block; font-size: 11px; font-weight: 500; opacity: .85; }
+.jobs { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.jobs li { background: #f7f5ff; border-radius: 999px; padding: 4px 12px; font-size: 14px; font-weight: 700; }
+/* 動物占いの組み立てを参考に足したもの（2026-12-07） */
+.hero .subname { margin: 2px 0 4px; font-size: 18px; font-weight: 800; color: #2d2a3e; }
+.hero .subname::before { content: '〈'; } .hero .subname::after { content: '〉'; }
+.hero .power { margin: 6px 0 0; font-size: 15px; color: #2d2a3e; }
+.aruaru { margin: 4px 0 0; padding: 0; list-style: none; font-size: 15px; }
+.aruaru li { padding: 6px 0 6px 1.6em; border-bottom: 1px dashed #e4e0f2; position: relative; }
+.aruaru li::before { content: '✓'; position: absolute; left: 2px; color: var(--c); font-weight: 800; }
+.sub-you { margin: 4px 0 8px; font-size: 15px; }
+.sub-you b { display: block; font-size: 20px; color: var(--c); }
+.mf { margin: 4px 0; font-size: 15px; }
+.mf span { display: inline-block; min-width: 3.2em; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: #f7f5ff; font-size: 13px; font-weight: 700; text-align: center; }
+.mf span.me, .scenes-h.me { background: var(--c); color: #fff; }
+.scenes-h.me { display: inline-block; padding: 1px 10px; border-radius: 999px; }
+.subs { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.subs li { background: #f7f5ff; border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+.subs li.me { background: var(--c); color: #fff; font-weight: 800; }
+.jobs.no li { background: #f1f0f4; color: #6d6880; font-weight: 500; }
+.h3-2 { margin-top: 16px; }
+.ranks { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 10px; }
+.rank { display: flex; gap: 8px; align-items: flex-start; }
+.rank .no { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--c); color: #fff; font-weight: 800; text-align: center; line-height: 26px; margin-top: 14px; }
+.ranks.bad .no { background: #9a96a8; }
+.rank img { flex: none; width: 54px; height: 54px; }
+.rank b { display: block; font-size: 15px; }
+.rank p { margin: 2px 0 0; font-size: 14px; }
+.rank .tip { color: var(--c); font-weight: 700; }
+.summary { border-top: 4px solid var(--c); }
